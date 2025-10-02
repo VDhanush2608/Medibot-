@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Medicare Chatbot System</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+            background-image: url('bp.jpg'); /* Replace with the path to your image */
+            background-size: cover; /* Ensures the image covers the entire background */
+            background-position: center center; /* Keeps the image centered */
+            background-repeat: no-repeat; /* Prevents the image from repeating */
+            background-attachment: fixed; /* Keeps the background fixed when scrolling */
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        .signup-container {
+            max-width: 500px;
+            margin: 50px auto;
+            background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent white background for the sign-up card */
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Stronger shadow for better contrast */
+            padding: 30px;
+        }
+        .signup-card h2 {
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            text-align: center;
+        }
+        .signup-card .form-group {
+            margin-bottom: 20px;
+        }
+        .signup-card .btn {
+            font-size: 16px;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        .signup-card .text-center {
+            margin-top: 20px;
+        }
+        .invalid-feedback {
+            display: block;
+        }
+        .signup-container .form-control {
+            background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent input fields */
+        }
+    </style>
+</head>
+<body>
+    <div class="signup-container">
+        <div class="card signup-card">
+            <div class="card-body">
+                <h2 class="card-title">Sign Up</h2>
+                <form id="signupForm">
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" class="form-control" id="username" placeholder="Enter your username" required>
+                        <div class="invalid-feedback">
+                            Username is required.
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email address</label>
+                        <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                        <div class="invalid-feedback">
+                            A valid email is required.
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" class="form-control" id="password" placeholder="Enter your password" required minlength="6">
+                        <div class="invalid-feedback">
+                            Password must be at least 6 characters long.
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" class="form-control" id="confirmPassword" placeholder="Confirm your password" required>
+                        <div class="invalid-feedback">
+                            Passwords must match.
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Sign Up</button>
+                    <div class="text-center mt-3">
+                        <p>Already have an account? <a href="loginpage.html">Login</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS and dependencies -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+        (function () {
+            'use strict';
+            window.addEventListener('load', function () {
+                var form = document.getElementById('signupForm');
+                var password = document.getElementById('password');
+                var confirmPassword = document.getElementById('confirmPassword');
+
+                form.addEventListener('submit', function (event) {
+                    // Prevent form submission
+                    event.preventDefault();
+                    event.stopPropagation();
+
+                    // Check for form validity
+                    if (form.checkValidity()) {
+                        // Custom validation for matching passwords
+                        if (password.value !== confirmPassword.value) {
+                            confirmPassword.setCustomValidity("Passwords do not match.");
+                        } else {
+                            confirmPassword.setCustomValidity(""); // Clear the error
+
+                            // If everything is valid, show success message and redirect
+                            alert("Sign Up successful!");
+                            window.location.href = "loginpage.html"; // Redirect to the next location
+                        }
+                    }
+
+                    form.classList.add('was-validated');
+                }, false);
+            }, false);
+        })();
+    </script>
+</body>
+</html>

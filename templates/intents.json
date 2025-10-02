@@ -1,0 +1,603 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hey",
+        "How are you",
+        "Is anyone there?",
+        "Hello",
+        "Good day"
+      ],
+      "responses": [
+        "Hey :-)",
+        "Hello, thanks for visiting",
+        "Hi there, what can I do for you?",
+        "Hi there, how can I help?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye"
+      ],
+      "responses": [
+        "See you later, thanks for visiting",
+        "Have a nice day",
+        "Bye! Come back again soon."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That's helpful",
+        "Thank's a lot!"
+      ],
+      "responses": [
+        "Happy to help!",
+        "Any time!",
+        "My pleasure"
+      ]
+    },
+    {
+      "tag": "sr1",
+      "patterns": [
+        "burning micturition, bladder discomfort, foul smell of urine, continuous feel of urine"
+      ],
+      "responses": [
+        "You may be having a urinary tract infection (UTI).",
+        "An infection of the kidney, ureter, bladder, or urethra. Common symptoms include a frequent urge to urinate and pain or burning when urinating.",
+        "Drink plenty of water",
+        "Increase vitamin C intake",
+        "Drink cranberry juice",
+        "Take probiotics"
+      ]
+    },
+    {
+      "tag": "sr2",
+      "patterns": [
+        "skin rash, joint pain, skin peeling, silver-like dusting, small dents in nails, inflammatory nails"
+      ],
+      "responses": [
+        "You may be having Psoriasis.",
+        "Psoriasis is a common skin disorder that forms thick, red, bumpy patches covered with silvery scales. Most commonly appears on the scalp, elbows, knees, and lower back.",
+        "Wash hands with warm soapy water",
+        "Stop bleeding using pressure",
+        "Consult a doctor",
+        "Take salt baths"
+      ]
+    },
+    {
+      "tag": "sr3",
+      "patterns": [
+        "skin rash, high fever, blister, red sore around nose, yellow crust ooze"
+      ],
+      "responses": [
+        "You may be having Impetigo.",
+        "Impetigo is a highly contagious skin infection that usually appears as red sores on the face, especially around the nose and mouth. The sores burst and develop honey-colored crusts.",
+        "Soak affected area in warm water",
+        "Use antibiotics",
+        "Remove scabs with a wet compressed cloth",
+        "Consult a doctor"
+      ]
+    },
+    {
+      "tag": "sr4",
+      "patterns": [
+        "itching, skin rash, nodal skin eruptions, dischromic patches"
+      ],
+      "responses": [
+        "You may be having a fungal infection.",
+        "Fungal infections occur when a fungus takes over an area of the body and the immune system cannot handle it.",
+        "Bath twice",
+        "Use Dettol or neem in bathing water",
+        "Keep the infected area dry",
+        "Use clean cloths"
+      ]
+    },
+    {
+      "tag": "sr5",
+      "patterns": [
+        "continuous sneezing, shivering, chills, watering from eyes"
+      ],
+      "responses": [
+        "You may be having an allergy.",
+        "An allergy is an immune system response to a foreign substance that is not typically harmful to your body.",
+        "Apply calamine",
+        "Cover area with a bandage",
+        "Use ice to compress itching"
+      ]
+    },
+    {
+      "tag": "sr6",
+      "patterns": [
+        "stomach pain, acidity, ulcers on tongue, vomiting, cough, chest pain"
+      ],
+      "responses": [
+        "You may be having GERD.",
+        "Gastroesophageal reflux disease (GERD) affects the lower esophageal sphincter, causing heartburn or acid indigestion.",
+        "Avoid fatty, spicy food",
+        "Avoid lying down after eating",
+        "Maintain a healthy weight",
+        "Exercise"
+      ]
+    },
+    {
+      "tag": "sr7",
+      "patterns": [
+        "itching, vomiting, yellowish skin, nausea, loss of appetite, abdominal pain, yellowing of eyes"
+      ],
+      "responses": [
+        "You may be having Chronic Cholestasis.",
+        "Chronic cholestasis involves defective bile acid transport from the liver to the intestine.",
+        "Take cold baths",
+        "Use anti-itch medicine",
+        "Consult a doctor",
+        "Eat healthy"
+      ]
+    },
+    {
+      "tag": "sr8",
+      "patterns": [
+        "itching, skin rash, stomach pain, burning micturition, spotting urination"
+      ],
+      "responses": [
+        "You may be having a drug reaction.",
+        "An adverse drug reaction (ADR) is an injury caused by taking medication.",
+        "Consult the nearest hospital"
+      ]
+    },
+    {
+      "tag": "sr9",
+      "patterns": [
+        "vomiting, loss of appetite, abdominal pain, passage of gases, internal itching, indigestion"
+      ],
+      "responses": [
+        "You may be having Peptic Ulcer Disease.",
+        "Peptic ulcer disease (PUD) involves a break in the inner lining of the stomach or small intestine.",
+        "Avoid fatty, spicy food",
+        "Consume probiotic food",
+        "Eliminate milk",
+        "Limit alcohol"
+      ]
+    },
+    {
+      "tag": "sr10",
+      "patterns": [
+        "muscle wasting, patches in throat, high fever, extra-marital contacts"
+      ],
+      "responses": [
+        "You may be having AIDS.",
+        "Acquired immunodeficiency syndrome (AIDS) is caused by the human immunodeficiency virus (HIV) and interferes with your body's ability to fight infection.",
+        "Avoid open cuts",
+        "Wear PPE if possible",
+        "Consult a doctor",
+        "Follow up"
+      ]
+    },
+    {
+      "tag": "sr11",
+      "patterns": [
+        "fatigue, weight loss, restlessness, lethargy, irregular sugar level, blurred and distorted vision, obesity, excessive hunger, increased appetite, polyuria"
+      ],
+      "responses": [
+        "You may be having Diabetes.",
+        "Diabetes occurs when your blood glucose is too high. Insulin helps glucose from food get into your cells for energy.",
+        "Have a balanced diet",
+        "Exercise",
+        "Consult a doctor"
+      ]
+    },
+    {
+      "tag": "sr12",
+      "patterns": [
+        "vomiting, sunken eyes, dehydration, diarrhea"
+      ],
+      "responses": [
+        "You may be having Gastroenteritis.",
+        "Gastroenteritis is an inflammation of the digestive tract, causing diarrhea, abdominal cramps, nausea, and vomiting.",
+        "Stop eating solid food for a while",
+        "Take small sips of water",
+        "Rest",
+        "Ease back into eating"
+      ]
+    },
+    {
+      "tag": "sr13",
+      "patterns": [
+        "fatigue, cough, high fever, breathlessness, family history, mucoid sputum"
+      ],
+      "responses": [
+        "You may be having Bronchial Asthma.",
+        "Bronchial asthma causes the airways to swell and narrow, producing excess mucus and making it hard to breathe.",
+        "Switch to loose clothing",
+        "Take deep breaths",
+        "Get away from triggers",
+        "Seek help"
+      ]
+    },
+    {
+      "tag": "sr14",
+      "patterns": [
+        "headache, chest pain, dizziness, loss of balance, lack of concentration"
+      ],
+      "responses": [
+        "You may be having Hypertension.",
+        "Hypertension (high blood pressure) is a condition where blood pressure in the arteries is persistently elevated.",
+        "Meditation",
+        "Salt baths",
+        "Reduce stress",
+        "Get proper sleep"
+      ]
+    },
+    {
+      "tag": "sr15",
+      "patterns": [
+        "acidity, indigestion, headache, blurred and distorted vision, excessive hunger, stiff neck, depression, irritability, visual disturbances"
+      ],
+      "responses": [
+        "You may be having a Migraine.",
+        "A migraine causes severe throbbing pain, usually on one side of the head, and is often accompanied by nausea and sensitivity to light and sound.",
+        "Meditation",
+        "Reduce stress",
+        "Use polarized glasses in the sun",
+        "Consult a doctor"
+      ]
+    },
+    {
+      "tag": "sr16",
+      "patterns": [
+        "back pain, weakness in limbs, neck pain, dizziness, loss of balance"
+      ],
+      "responses": [
+        "You may be having Cervical Spondylosis.",
+        "Cervical spondylosis is age-related wear and tear affecting the spinal disks in your neck.",
+        "Use a heating pad or cold pack",
+        "Exercise",
+        "Take OTC pain relievers",
+        "Consult a doctor"
+      ]
+    },
+    {
+      "tag": "sr17",
+      "patterns": [
+        "vomiting, headache, weakness of one body side, altered sensorium"
+      ],
+      "responses": [
+        "You may be having Paralysis (brain hemorrhage).",
+        "Intracerebral hemorrhage (ICH) is when blood suddenly bursts into brain tissue, causing damage.",
+        "Consult a doctor",
+        "Massage",
+        "Eat healthy",
+        "Exercise"
+      ]
+    },
+    {
+      "tag": "sr18",
+      "patterns": [
+        "itching, vomiting, fatigue, weight loss, high fever, yellowish skin, dark urine, abdominal pain"
+      ],
+      "responses": [
+        "You may be having Jaundice.",
+        "Jaundice is a yellow staining of the skin and eyes due to high bilirubin levels.",
+        "Drink plenty of water",
+        "Consume milk thistle",
+        "Eat fruits and high-fiber food",
+        "Medication"
+      ]
+    },
+    {
+      "tag": "sr19",
+      "patterns": [
+        "chills, vomiting, high fever, sweating, headache, nausea, muscle pain"
+      ],
+      "responses": [
+        "You may be having Malaria.",
+        "Malaria is an infectious disease caused by protozoan parasites transmitted by mosquitoes.",
+        "Consult the nearest hospital",
+        "Avoid oily food",
+        "Avoid non-veg food",
+        "Keep mosquitoes out"
+      ]
+    },
+    {
+      "tag": "sr20",
+      "patterns": [
+        "itching, skin rash, fatigue, lethargy, high fever, headache, loss of appetite, mild fever, swelled lymph nodes, malaise, red spots over body"
+      ],
+      "responses": [
+        "You may be having Chickenpox.",
+        "Chickenpox is a highly contagious disease causing an itchy, blister-like rash.",
+        "Use neem in bathing",
+        "Consume neem leaves",
+        "Take the vaccine",
+        "Avoid public places"
+      ]
+    },
+    {
+      "tag": "sr21",
+      "patterns": [
+        "skin rash, chills, joint pain, vomiting, fatigue, high fever, headache, nausea, loss of appetite, pain behind the eyes, back pain, muscle pain, red spots over body"
+      ],
+      "responses": [
+        "You may be having Dengue.",
+        "Dengue is an acute infectious disease transmitted by mosquitoes, characterized by high fever, severe joint pain, and rash.",
+        "Drink papaya leaf juice",
+        "Avoid fatty, spicy food",
+        "Keep mosquitoes away",
+        "Keep hydrated"
+      ]
+    },
+    {
+      "tag": "sr22",
+      "patterns": [
+        "chills, vomiting, fatigue, high fever, nausea, constipation, abdominal pain, diarrhea, toxic look, belly pain"
+      ],
+      "responses": [
+        "You may be having Typhoid.",
+        "Typhoid fever is an illness caused by Salmonella typhi, characterized by fever, headache, constipation, and abdominal pain.",
+        "Eat high-calorie vegetables",
+        "Antibiotic therapy",
+        "Consult a doctor",
+        "Medication"
+      ]
+    },
+    {
+      "tag": "sr23",
+      "patterns": [
+        "joint pain, vomiting, yellowish skin, dark urine, nausea, loss of appetite, abdominal pain, diarrhea, mild fever, yellowing of eyes, muscle pain"
+      ],
+      "responses": [
+        "You may be having Hepatitis A.",
+        "Hepatitis A is a highly contagious liver infection caused by the hepatitis A virus.",
+        "Consult the nearest hospital",
+        "Wash hands thoroughly",
+        "Avoid fatty, spicy food",
+        "Medication"
+      ]
+    },
+    {
+      "tag": "sr24",
+      "patterns": [
+        "itching, fatigue, lethargy, yellowish skin, dark urine, loss of appetite, abdominal pain, yellow urine, yellowing of eyes, malaise, receiving blood transfusion, receiving unsterile injections"
+      ],
+      "responses": [
+        "You may be having Hepatitis B.",
+        "Hepatitis B is a liver infection caused by the hepatitis B virus, which can cause scarring, liver failure, and cancer.",
+        "Consult the nearest hospital",
+        "Vaccination",
+        "Eat healthy",
+        "Medication"
+      ]
+    },
+    {
+      "tag": "sr25",
+      "patterns": [
+        "fatigue, yellowish skin, nausea, loss of appetite, family history"
+      ],
+      "responses": [
+        "You may be having Hepatitis C.",
+        "Hepatitis C is an inflammation of the liver caused by the hepatitis C virus, which can lead to liver damage and cancer.",
+        "Consult the nearest hospital",
+        "Vaccination",
+        "Eat healthy",
+        "Medication"
+      ]
+    },
+    {
+      "tag": "sr26",
+      "patterns": [
+        "joint pain, vomiting, fatigue, yellowish skin, dark urine, nausea, loss of appetite, abdominal pain, yellowing of eyes"
+      ],
+      "responses": [
+        "You may be having Hepatitis D.",
+        "Hepatitis D is a liver infection caused by the hepatitis D virus, which can impair liver function and cause long-term problems.",
+        "Consult a doctor",
+        "Medication",
+        "Eat healthy",
+        "Follow up"
+      ]
+    },
+    {
+      "tag": "sr27",
+      "patterns": [
+        "joint pain, vomiting, fatigue, high fever, yellowish skin, dark urine, nausea, loss of appetite, abdominal pain, yellowing of eyes, coma, stomach bleeding"
+      ],
+      "responses": [
+        "You may be having Hepatitis E.",
+        "Hepatitis E is a rare form of liver inflammation transmitted through contaminated food or water.",
+        "Stop alcohol consumption",
+        "Rest",
+        "Consult a doctor",
+        "Medication"
+      ]
+    },
+    {
+      "tag": "sr28",
+      "patterns": [
+        "vomiting, yellowish skin, abdominal pain, swelling of stomach, distention of abdomen, history of alcohol consumption, fluid overload"
+      ],
+      "responses": [
+        "You may be having Alcoholic Hepatitis.",
+        "Alcoholic hepatitis is an inflammatory liver condition caused by excessive alcohol consumption.",
+        "Stop alcohol consumption",
+        "Consult a doctor",
+        "Medication",
+        "Follow up"
+      ]
+    },
+    {
+      "tag": "sr29",
+      "patterns": [
+        "chills, vomiting, fatigue, weight loss, cough, high fever, breathlessness, sweating, loss of appetite, mild fever, yellowing of eyes, swelled lymph nodes, malaise, phlegm, chest pain, blood in sputum"
+      ],
+      "responses": [
+        "You may be having Tuberculosis.",
+        "Tuberculosis (TB) is an infectious disease caused by Mycobacterium tuberculosis, typically affecting the lungs.",
+        "Cover your mouth",
+        "Consult a doctor",
+        "Medication",
+        "Rest"
+      ]
+    },
+    {
+      "tag": "sr30",
+      "patterns": [
+        "continuous sneezing, chills, fatigue, cough, high fever, headache, swelled lymph nodes, malaise, phlegm, throat irritation, redness of eyes, sinus pressure, runny nose, congestion, chest pain, loss of smell, muscle pain"
+      ],
+      "responses": [
+        "You may be having a Common Cold.",
+        "The common cold is a viral infection of the upper respiratory tract.",
+        "Drink vitamin C-rich drinks",
+        "Take steam",
+        "Avoid cold food",
+        "Keep fever in check"
+      ]
+    },
+    {
+      "tag": "sr31",
+      "patterns": [
+        "chills, fatigue, cough, high fever, breathlessness, sweating, malaise, chest pain, fast heart rate, rusty sputum"
+      ],
+      "responses": [
+        "You may be having Pneumonia.",
+        "Pneumonia is an infection in one or both lungs. Bacteria, viruses, and fungi cause it. The infection causes inflammation in the air sacs in your lungs, which are called alveoli. The alveoli fill with fluid or pus, making it difficult to breathe.",
+        "Consult a doctor",
+        "Medication",
+        "Rest",
+        "Follow up"
+      ]
+    },
+    {
+      "tag": "sr32",
+      "patterns": [
+        "constipation, pain during bowel movements, pain in anal region, bloody stool, irritation in anus"
+      ],
+      "responses": [
+        "You may be having Dimorphic Hemorrhoids (piles).",
+        "Hemorrhoids, also spelled haemorrhoids, are vascular structures in the anal canal. In their inflamed state, they can cause symptoms such as pain, bleeding, and itching.",
+        "Avoid fatty, spicy food",
+        "Consume witch hazel",
+        "Warm bath with Epsom salt",
+        "Consume aloe vera juice"
+      ]
+    },
+    {
+      "tag": "sr33",
+      "patterns": [
+        "vomiting, breathlessness, sweating, chest pain"
+      ],
+      "responses": [
+        "You may be having a Heart Attack.",
+        "The death of heart muscle due to the loss of blood supply. The loss of blood supply is usually caused by a complete blockage of a coronary artery, one of the arteries that supplies blood to the heart muscle.",
+        "Call an ambulance",
+        "Chew or swallow aspirin",
+        "Keep calm",
+        "Perform CPR if trained"
+      ]
+    },
+    {
+      "tag": "sr34",
+      "patterns": [
+        "fatigue, cramps, bruising, obesity, swollen legs, swollen blood vessels, prominent veins on calf"
+      ],
+      "responses": [
+        "You may be having Varicose Veins.",
+        "Varicose veins are enlarged, twisted veins that are visible just under the surface of the skin, often occurring in the legs.",
+        "Lie down flat and raise the legs high",
+        "Use ointments",
+        "Use vein compression stockings",
+        "Avoid standing still for long periods"
+      ]
+    },
+    {
+      "tag": "sr35",
+      "patterns": [
+        "fatigue, weight gain, cold hands and feet, mood swings, lethargy, dizziness, puffy face and eyes, enlarged thyroid, brittle nails, swollen extremities, depression, irritability, abnormal menstruation"
+      ],
+      "responses": [
+        "You may be having Hypothyroidism.",
+        "Hypothyroidism occurs when the thyroid gland does not produce enough thyroid hormones, leading to a slow metabolism.",
+        "Eat healthy",
+        "Massage",
+        "Use lemon balm",
+        "Take thyroid hormone replacement therapy"
+      ]
+    },
+    {
+      "tag": "sr36",
+      "patterns": [
+        "vomiting, fatigue, anxiety, sweating, headache, nausea, blurred and distorted vision, excessive hunger, slurred speech, irritability, palpitations"
+      ],
+      "responses": [
+        "You may be having Hypoglycemia.",
+        "Hypoglycemia is a condition in which your blood sugar (glucose) level is lower than normal. It can occur in people with diabetes or other conditions.",
+        "Lie down on your side",
+        "Check pulse",
+        "Drink sugary drinks",
+        "Consult a doctor"
+      ]
+    },
+    {
+      "tag": "sr37",
+      "patterns": [
+        "joint pain, neck pain, knee pain, hip joint pain, swelling joints, painful walking"
+      ],
+      "responses": [
+        "You may be having Osteoarthritis.",
+        "Osteoarthritis is a degenerative joint disease where the cartilage that cushions the ends of the bones wears down over time.",
+        "Take acetaminophen",
+        "Consult the nearest hospital",
+        "Follow up",
+        "Take salt baths"
+      ]
+    },
+    {
+      "tag": "sr38",
+      "patterns": [
+        "muscle weakness, stiff neck, swelling joints, movement stiffness, painful walking"
+      ],
+      "responses": [
+        "You may be having Arthritis.",
+        "Arthritis involves inflammation of the joints, causing pain and stiffness. Common types include osteoarthritis and rheumatoid arthritis.",
+        "Exercise",
+        "Use hot and cold therapy",
+        "Try acupuncture",
+        "Massage"
+      ]
+    },
+    {
+      "tag": "sr39",
+      "patterns": [
+        "vomiting, headache, nausea, spinning movements, loss of balance, unsteadiness"
+      ],
+      "responses": [
+        "You may be having Benign Paroxysmal Positional Vertigo (BPPV).",
+        "BPPV is a common cause of vertigo that causes brief episodes of dizziness or spinning sensations.",
+        "Lie down",
+        "Avoid sudden changes in position",
+        "Avoid abrupt head movements",
+        "Relax"
+      ]
+    },
+    {
+      "tag": "sr40",
+      "patterns": [
+        "skin rash, pus-filled pimples, blackheads, scarring"
+      ],
+      "responses": [
+        "You may be having Acne.",
+        "Acne vulgaris is a common skin condition where hair follicles become clogged with oil and dead skin cells, leading to pimples and other lesions.",
+        "Bath twice daily",
+        "Avoid fatty and spicy food",
+        "Drink plenty of water",
+        "Avoid using too many products"
+      ]
+    }
+  ]
+}
